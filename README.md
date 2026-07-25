@@ -5,8 +5,7 @@ An AI-powered document question-answering chatbot that allows users to upload PD
 The application uses Retrieval-Augmented Generation (RAG) to retrieve relevant document content before generating answers using Google Gemini AI.
 
 ## 🚀 Live Demo
-
-Coming soon.
+https://smrt-doc-chatbot.streamlit.app/
 
 ## ✨ Features
 
